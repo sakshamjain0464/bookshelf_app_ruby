@@ -12,6 +12,6 @@ namespace :sphinx do
 
   desc "Reindex Sphinx"
   task reindex: :environment do
-    system("#{SPHINX_BIN_PATH}/indexer.exe --config #{SPHINX_CONFIG_PATH} --all --rotate")
+    system("#{SPHINX_BIN_PATH}/indexer.exe --config #{SPHINX_CONFIG_PATH} --all")
   end
 end

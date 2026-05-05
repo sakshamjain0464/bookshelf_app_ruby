@@ -45,3 +45,46 @@
 [Wed May  6 00:11:03.624 2026] [57544:18784] caught SIGTERM, shutting down
 [Wed May  6 00:11:03.624 2026] [57544:9940] WARNING: accept() failed: WSA error 10038
 [Wed May  6 00:11:03.657 2026] [57544:18784] shutdown complete
+[Wed May  6 00:11:06.141 2026] [42892:26760] listening on all interfaces, port=9312
+[Wed May  6 00:11:06.142 2026] [42892:26760] listening on all interfaces, port=9306
+[Wed May  6 00:11:06.142 2026] [42892:26760] WARNING: index 'books_all': min_infix_len=2 changed to 2, required minimum value
+[Wed May  6 00:11:06.178 2026] [42892:26760] accepting connections
+[Wed May  6 00:11:06.178 2026] [42892:58948] warming up 1 indexes...
+[Wed May  6 00:11:06.179 2026] [42892:58948] warmed up 1 indexes in 0.0 sec
+[Wed May  6 00:16:01.831 2026] [42892:26760] caught SIGTERM, shutting down
+[Wed May  6 00:16:01.831 2026] [42892:36184] WARNING: accept() failed: WSA error 10038
+[Wed May  6 00:16:02.389 2026] [42892:26760] shutdown complete
+[Wed May  6 00:16:38.985 2026] [22424:4812] listening on all interfaces, port=9312
+[Wed May  6 00:16:38.985 2026] [22424:4812] listening on all interfaces, port=9306
+[Wed May  6 00:16:38.986 2026] [22424:4812] WARNING: index 'books_all': min_infix_len=2 changed to 2, required minimum value
+[Wed May  6 00:16:39.011 2026] [22424:12704] warming up 1 indexes...
+[Wed May  6 00:16:39.012 2026] [22424:4812] accepting connections
+[Wed May  6 00:16:39.012 2026] [22424:12704] warmed up 1 indexes in 0.0 sec
+[Wed May  6 00:17:28.691 2026] [22424:4812] caught SIGTERM, shutting down
+[Wed May  6 00:17:28.691 2026] [22424:26752] WARNING: accept() failed: WSA error 10038
+[Wed May  6 00:17:29.396 2026] [22424:4812] shutdown complete
+[Wed May  6 00:18:01.722 2026] [53176:36200] listening on all interfaces, port=9312
+[Wed May  6 00:18:01.723 2026] [53176:36200] listening on all interfaces, port=9306
+[Wed May  6 00:18:01.723 2026] [53176:36200] WARNING: index 'books_all': min_infix_len=2 changed to 2, required minimum value
+[Wed May  6 00:18:01.747 2026] [53176:36200] accepting connections
+[Wed May  6 00:18:01.747 2026] [53176:1916] warming up 1 indexes...
+[Wed May  6 00:18:01.747 2026] [53176:1916] warmed up 1 indexes in 0.0 sec
+[Wed May  6 00:18:06.811 2026] [53176:36200] caught SIGTERM, shutting down
+[Wed May  6 00:18:06.811 2026] [53176:45624] WARNING: accept() failed: WSA error 10038
+[Wed May  6 00:18:07.788 2026] [53176:36200] shutdown complete
+[Wed May  6 00:21:26.663 2026] [46532:26776] listening on all interfaces, port=9312
+[Wed May  6 00:21:26.663 2026] [46532:26776] listening on all interfaces, port=9306
+[Wed May  6 00:21:26.664 2026] [46532:26776] WARNING: index 'books_all': min_infix_len=2 changed to 2, required minimum value
+[Wed May  6 00:21:26.675 2026] [46532:26776] rotating index 'books_all': success
+[Wed May  6 00:21:26.708 2026] [46532:31680] warming up 1 indexes...
+[Wed May  6 00:21:26.708 2026] [46532:26776] accepting connections
+[Wed May  6 00:21:26.708 2026] [46532:31680] warmed up 1 indexes in 0.0 sec
+[Wed May  6 00:35:29.303 2026] [46532:26776] caught SIGTERM, shutting down
+[Wed May  6 00:35:29.304 2026] [46532:30316] WARNING: accept() failed: WSA error 10038
+[Wed May  6 00:35:29.801 2026] [46532:26776] shutdown complete
+[Wed May  6 00:35:52.441 2026] [25088:24860] listening on all interfaces, port=9312
+[Wed May  6 00:35:52.442 2026] [25088:24860] listening on all interfaces, port=9306
+[Wed May  6 00:35:52.442 2026] [25088:24860] WARNING: index 'books_all': min_infix_len=2 changed to 2, required minimum value
+[Wed May  6 00:35:52.476 2026] [25088:7848] warming up 1 indexes...
+[Wed May  6 00:35:52.476 2026] [25088:7848] warmed up 1 indexes in 0.0 sec
+[Wed May  6 00:35:52.476 2026] [25088:24860] accepting connections

@@ -1,11 +1,12 @@
 # app/jobs/sphinx_full_reindex_job.rb
-class SphinxFullReindexJob < ApplicationJob
-  queue_as :default
+class SphinxFullReindexJob
+  include Sidekiq::Job
 
   def perform
-    system("#{Rails.root}/vendor/bin/indexer.exe --config #{Rails.root}/vendor/config/sphinx.conf --all --rotate")
+    Rails.logger.info "🔥 Sphinx reindex started at #{Time.current}"
 
-    # reset delta flags
-    Book.update_all(delta: false)
+    system("indexer --all --rotate")
+
+    Rails.logger.info "✅ Sphinx reindex finished at #{Time.current}"
   end
 end

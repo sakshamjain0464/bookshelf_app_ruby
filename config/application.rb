@@ -10,6 +10,9 @@ ENV["MARIADB_TLS_DISABLE_PEER_VERIFICATION"] = "1"
 
 module BookshelfApp
   class Application < Rails::Application
+    config.middleware.use ActionDispatch::Cookies
+    config.middleware.use ActionDispatch::Session::CookieStore
+    config.session_store :cookie_store, key: "_your_app_session"
     # Initialize configuration defaults for originally generated Rails version.
     config.load_defaults 8.1
 
