@@ -1,0 +1,47 @@
+[Tue May  5 00:38:09.615 2026] [22980:55788] listening on all interfaces, port=9312
+[Tue May  5 00:38:09.616 2026] [22980:55788] listening on all interfaces, port=9306
+[Tue May  5 00:38:09.616 2026] [22980:55788] WARNING: index 'books_index': config error: duplicate attribute name 'id'; NOT SERVING
+[Tue May  5 00:38:09.616 2026] [22980:55788] FATAL: no valid indexes to serve
+[Tue May  5 00:38:09.617 2026] [22980:55788] shutdown complete
+[Tue May  5 00:39:03.152 2026] [4020:43244] listening on all interfaces, port=9312
+[Tue May  5 00:39:03.152 2026] [4020:43244] listening on all interfaces, port=9306
+[Tue May  5 00:39:03.153 2026] [4020:6840] WARNING: index 'books_index': prealloc: failed to open vendor/sphinx/data/books_index.sph: No such file or directory; NOT SERVING
+[Tue May  5 00:39:03.157 2026] [4020:43244] FATAL: no valid indexes to serve
+[Tue May  5 00:39:03.158 2026] [4020:43244] shutdown complete
+[Tue May  5 21:41:30.120 2026] [23220:36952] listening on all interfaces, port=9312
+[Tue May  5 21:41:30.121 2026] [23220:36952] listening on all interfaces, port=9306
+[Tue May  5 21:41:30.138 2026] [23220:55240] warming up 2 indexes...
+[Tue May  5 21:41:30.138 2026] [23220:36952] accepting connections
+[Tue May  5 21:41:30.138 2026] [23220:55240] warmed up 2 indexes in 0.0 sec
+[Tue May  5 21:42:05.253 2026] [23220:36952] caught SIGTERM, shutting down
+[Tue May  5 21:42:05.253 2026] [23220:56940] WARNING: accept() failed: WSA error 10038
+[Tue May  5 21:42:05.340 2026] [23220:36952] shutdown complete
+[Tue May  5 22:16:30.298 2026] [58684:10844] listening on all interfaces, port=9312
+[Tue May  5 22:16:30.299 2026] [58684:10844] listening on all interfaces, port=9306
+[Tue May  5 22:16:30.329 2026] [58684:10844] rotating index 'books_delta_index': success
+[Tue May  5 22:16:30.347 2026] [58684:39608] warming up 2 indexes...
+[Tue May  5 22:16:30.347 2026] [58684:10844] accepting connections
+[Tue May  5 22:16:30.347 2026] [58684:39608] warmed up 2 indexes in 0.0 sec
+[Tue May  5 22:46:42.692 2026] [58684:54196] WARNING: failed to receive MySQL request body (client=127.0.0.1:63658(8)), error: 10054 'WSA error 10054', sock=4968
+[Tue May  5 22:47:27.550 2026] [58684:54196] WARNING: failed to receive MySQL request body (client=127.0.0.1:58437(9)), error: 10054 'WSA error 10054', sock=7984
+[Wed May  6 00:00:15.297 2026] [58684:10844] caught SIGTERM, shutting down
+[Wed May  6 00:00:15.297 2026] [58684:54196] WARNING: accept() failed: WSA error 10038
+[Wed May  6 00:00:16.097 2026] [58684:10844] shutdown complete
+[Wed May  6 00:00:34.658 2026] [35720:28888] listening on all interfaces, port=9312
+[Wed May  6 00:00:34.661 2026] [35720:28888] listening on all interfaces, port=9306
+[Wed May  6 00:00:34.664 2026] [35720:36068] WARNING: index 'books_all': prealloc: failed to open vendor/data/books_all.sph: No such file or directory; NOT SERVING
+[Wed May  6 00:00:34.679 2026] [35720:28888] FATAL: no valid indexes to serve
+[Wed May  6 00:00:34.681 2026] [35720:28888] shutdown complete
+[Wed May  6 00:01:38.101 2026] [57504:58852] listening on all interfaces, port=9312
+[Wed May  6 00:01:38.102 2026] [57504:58852] listening on all interfaces, port=9306
+[Wed May  6 00:01:38.104 2026] [57504:36244] WARNING: index 'books_all': prealloc: failed to open vendor/data/books_all.sph: No such file or directory; NOT SERVING
+[Wed May  6 00:01:38.116 2026] [57504:58852] FATAL: no valid indexes to serve
+[Wed May  6 00:01:38.118 2026] [57504:58852] shutdown complete
+[Wed May  6 00:02:32.806 2026] [57544:18784] listening on all interfaces, port=9312
+[Wed May  6 00:02:32.808 2026] [57544:18784] listening on all interfaces, port=9306
+[Wed May  6 00:02:32.846 2026] [57544:18784] accepting connections
+[Wed May  6 00:02:32.847 2026] [57544:9552] warming up 1 indexes...
+[Wed May  6 00:02:32.848 2026] [57544:9552] warmed up 1 indexes in 0.0 sec
+[Wed May  6 00:11:03.624 2026] [57544:18784] caught SIGTERM, shutting down
+[Wed May  6 00:11:03.624 2026] [57544:9940] WARNING: accept() failed: WSA error 10038
+[Wed May  6 00:11:03.657 2026] [57544:18784] shutdown complete

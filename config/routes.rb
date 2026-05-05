@@ -9,6 +9,8 @@ Rails.application.routes.draw do
 # root "posts#index"
 # config/routes.rb
 namespace :api do
+    delete "books/clear_cache", to: "books#clear_cache"  # 👈 put this FIRST
     resources :books
+    get "search", to: "books#search"
 end
 end

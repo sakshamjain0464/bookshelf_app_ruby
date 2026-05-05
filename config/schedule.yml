@@ -1,0 +1,4 @@
+# config/schedule.yml
+sphinx_full_reindex:
+  cron: "0 0 * * *"   # 12:00 AM daily
+  class: "SphinxFullReindexJob"

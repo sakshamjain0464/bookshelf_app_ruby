@@ -6,6 +6,8 @@ require "rails/all"
 # you've limited to :test, :development, or :production.
 Bundler.require(*Rails.groups)
 
+ENV["MARIADB_TLS_DISABLE_PEER_VERIFICATION"] = "1"
+
 module BookshelfApp
   class Application < Rails::Application
     # Initialize configuration defaults for originally generated Rails version.
@@ -28,5 +30,15 @@ module BookshelfApp
     # Middleware like session, flash, cookies can be added back manually.
     # Skip views, helpers and assets when generating a new resource.
     config.api_only = true
+    config.content_security_policy do |policy|
+  Rails.application.config.content_security_policy do |policy|
+  policy.default_src :self, :http, :https, :unsafe_inline, :unsafe_eval
+  policy.connect_src :self, :http, :https
+end
+
+  policy.img_src     :self, :https, :data
+  policy.script_src  :self, :https, :unsafe_inline
+  policy.style_src   :self, :https, :unsafe_inline
+end
   end
 end

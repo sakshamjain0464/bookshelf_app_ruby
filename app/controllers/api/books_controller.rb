@@ -32,6 +32,28 @@ class Api::BooksController < ApplicationController
     head :no_content
   end
 
+  def search
+    query = params[:q]
+
+    return render json: [] if query.blank?
+
+    results = BookSearchService.search(query)
+
+    render json: results
+  end
+
+  def clear_cache
+    # safety: only allow in development/test
+    unless Rails.env.development? || Rails.env.test?
+          return render json: { error: "Not allowed" }, status: :forbidden
+    end
+
+    redis = Redis.new
+    redis.flushall
+
+    render json: { message: "Redis cache cleared successfully" }
+  end
+
   private
 
   def set_book
