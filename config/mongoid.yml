@@ -1,0 +1,20 @@
+development:
+  clients:
+    default:
+      uri: <%= ENV['MONGODB_URI'] %>
+      options:
+        server_selection_timeout: 5
+
+test:
+  clients:
+    default:
+      database: bookshelf_app_test
+      hosts:
+        - localhost:27017
+
+production:
+  clients:
+    default:
+      uri: <%= ENV['MONGODB_URI'] %>
+      options:
+        server_selection_timeout: 5

@@ -2,3 +2,8 @@
 sphinx_full_reindex:
   cron: "44 0 * * *"   # 12:30 AM daily
   class: "SphinxFullReindexJob"
+
+daily_books_report:
+  cron: "25 15 * * *"
+  class: "DailyBooksReportJob"
+  queue: default

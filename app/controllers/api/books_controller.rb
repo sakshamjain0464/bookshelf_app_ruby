@@ -69,6 +69,13 @@ end
     render json: { message: "Redis cache cleared successfully" }
   end
 
+  def send_report
+    jid = DailyBooksReportJob.perform_async
+    render json: { message: "Daily books report has been queued", job_id: jid }, status: :accepted
+  rescue => e
+    render json: { error: e.message }, status: :unprocessable_entity
+  end
+
   private
 
   def set_book

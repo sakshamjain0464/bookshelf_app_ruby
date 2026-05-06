@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Books Report</title>
+  </head>
+  <body style="margin: 0; padding: 0; background-color: #f3f6f9; font-family: Arial, Helvetica, sans-serif; color: #1f2d3d;">
+    <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="background-color: #f3f6f9; padding: 24px 12px;">
+      <tr>
+        <td align="center">
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="680" style="width: 100%; max-width: 680px; background-color: #ffffff; border: 1px solid #dce3ea; border-radius: 14px; overflow: hidden;">
+            <tr>
+              <td style="background: linear-gradient(120deg, #0b6f8a 0%, #0a4f70 100%); padding: 28px 28px 22px;">
+                <p style="margin: 0; color: #d6edf6; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; font-weight: bold;">
+                  Bookshelf
+                </p>
+                <h1 style="margin: 8px 0 0; color: #ffffff; font-size: 24px; line-height: 1.25;">
+                  Daily Books Report
+                </h1>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding: 22px 28px 12px;">
+                <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="background-color: #f7fbfe; border: 1px solid #d5e7f0; border-radius: 12px;">
+                  <tr>
+                    <td style="padding: 14px 16px;">
+                      <p style="margin: 0; color: #526476; font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; font-weight: bold;">
+                        Snapshot
+                      </p>
+                      <p style="margin: 6px 0 0; color: #17324a; font-size: 18px; font-weight: bold;">
+                        <%= @books.count %> books in catalog
+                      </p>
+                      <p style="margin: 6px 0 0; color: #627386; font-size: 13px;">
+                        Generated on <%= Time.current.strftime("%d %b %Y, %I:%M %p") %>
+                      </p>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding: 8px 28px 28px;">
+                <% if @books.any? %>
+                  <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="border: 1px solid #dce3ea; border-radius: 10px; overflow: hidden;">
+                    <tr style="background-color: #f8fafc;">
+                      <th align="left" style="padding: 11px 12px; font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: #5b6d80; border-bottom: 1px solid #dce3ea;">
+                        Title
+                      </th>
+                      <th align="left" style="padding: 11px 12px; font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: #5b6d80; border-bottom: 1px solid #dce3ea;">
+                        Author
+                      </th>
+                      <th align="left" style="padding: 11px 12px; font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: #5b6d80; border-bottom: 1px solid #dce3ea;">
+                        ISBN
+                      </th>
+                      <th align="left" style="padding: 11px 12px; font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: #5b6d80; border-bottom: 1px solid #dce3ea;">
+                        Language
+                      </th>
+                    </tr>
+                    <% @books.each do |book| %>
+                      <tr>
+                        <td style="padding: 12px; font-size: 14px; color: #1f2d3d; border-bottom: 1px solid #e8edf2;">
+                          <strong><%= book.title.presence || "-" %></strong>
+                        </td>
+                        <td style="padding: 12px; font-size: 14px; color: #2d3f52; border-bottom: 1px solid #e8edf2;">
+                          <%= book.author.presence || "-" %>
+                        </td>
+                        <td style="padding: 12px; font-size: 14px; color: #2d3f52; border-bottom: 1px solid #e8edf2;">
+                          <%= book.isbn.presence || "-" %>
+                        </td>
+                        <td style="padding: 12px; font-size: 14px; color: #2d3f52; border-bottom: 1px solid #e8edf2;">
+                          <%= book.language.presence || "-" %>
+                        </td>
+                      </tr>
+                    <% end %>
+                  </table>
+                <% else %>
+                  <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="border: 1px solid #dce3ea; border-radius: 10px;">
+                    <tr>
+                      <td align="center" style="padding: 24px; color: #5f7082; font-size: 14px;">
+                        No books available in the catalog yet.
+                      </td>
+                    </tr>
+                  </table>
+                <% end %>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding: 0 28px 24px; color: #7a8a99; font-size: 12px; line-height: 1.5;">
+                This email was generated automatically by Bookshelf.
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
