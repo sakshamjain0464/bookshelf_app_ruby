@@ -88,3 +88,22 @@
 [Wed May  6 00:35:52.476 2026] [25088:7848] warming up 1 indexes...
 [Wed May  6 00:35:52.476 2026] [25088:7848] warmed up 1 indexes in 0.0 sec
 [Wed May  6 00:35:52.476 2026] [25088:24860] accepting connections
+[Wed May  6 10:48:43.336 2026] [43080:13652] listening on all interfaces, port=9312
+[Wed May  6 10:48:43.337 2026] [43080:13652] listening on all interfaces, port=9306
+[Wed May  6 10:48:43.338 2026] [43080:13652] WARNING: index 'books_all': min_infix_len=2 changed to 2, required minimum value
+[Wed May  6 10:48:43.345 2026] [43080:41488] WARNING: binlog: index 'books_all': log 'vendor/data//books_all.binlog.0000' does not contain BLOP_SUMMARY (too small)
+[Wed May  6 10:48:43.345 2026] [43080:41488] binlog: index 'books_all': replaying log 'vendor/data//books_all.binlog.0000', tid meta range [-1, -1]
+[Wed May  6 10:48:43.346 2026] [43080:41488] binlog: index 'books_all': empty log skipped
+[Wed May  6 10:48:43.350 2026] [43080:13652] binlog: replayed total 1 files for 1 indexes using 1 threads in 0.0 sec
+[Wed May  6 10:48:43.350 2026] [43080:26000] warming up 1 indexes...
+[Wed May  6 10:48:43.350 2026] [43080:13652] accepting connections
+[Wed May  6 10:48:43.350 2026] [43080:26000] warmed up 1 indexes in 0.0 sec
+[Wed May  6 11:22:16.819 2026] [43080:13652] caught SIGTERM, shutting down
+[Wed May  6 11:22:16.819 2026] [43080:40112] WARNING: accept() failed: WSA error 10038
+[Wed May  6 11:22:17.840 2026] [43080:13652] shutdown complete
+[Wed May  6 11:23:46.657 2026] [27140:26892] listening on all interfaces, port=9312
+[Wed May  6 11:23:46.659 2026] [27140:26892] listening on all interfaces, port=9306
+[Wed May  6 11:23:46.659 2026] [27140:26892] WARNING: index 'books_all': min_infix_len=2 changed to 2, required minimum value
+[Wed May  6 11:23:46.702 2026] [27140:12524] warming up 1 indexes...
+[Wed May  6 11:23:46.702 2026] [27140:26892] accepting connections
+[Wed May  6 11:23:46.702 2026] [27140:12524] warmed up 1 indexes in 0.0 sec

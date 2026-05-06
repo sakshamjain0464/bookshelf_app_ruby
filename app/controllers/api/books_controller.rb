@@ -3,8 +3,19 @@ class Api::BooksController < ApplicationController
   before_action :set_book, only: [ :show, :update, :destroy ]
 
   def index
-    render json: Book.all
+  books = Book.all
+
+  # 🔍 Filter by language
+  if params[:language].present?
+    books = books.where(language: params[:language])
   end
+
+  # ↕️ Sort by title
+  order = params[:order] == "desc" ? "desc" : "asc"
+  books = books.order(title: order)
+
+  render json: books
+end
 
   def show
     render json: @book
@@ -37,7 +48,11 @@ class Api::BooksController < ApplicationController
 
     return render json: [] if query.blank?
 
-    results = BookSearchService.search(query)
+    results = BookSearchService.search(
+  query,
+  language: params[:language],
+  order: params[:order]
+)
 
     render json: results
   end

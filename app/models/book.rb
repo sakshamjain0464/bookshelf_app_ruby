@@ -7,6 +7,6 @@ class Book < ApplicationRecord
       update_column(:delta, true)
 
       # async call (non-blocking)
-      SphinxDeltaIndexJob.perform_later
+      SphinxFullReindexJob.perform_async
   end
 end

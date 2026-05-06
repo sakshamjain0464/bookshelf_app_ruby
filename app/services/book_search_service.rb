@@ -1,27 +1,43 @@
-# app/services/book_search_service.rb
 require "redis"
+
 class BookSearchService
-  def self.search(query)
+  def self.search(query, language: nil, order: "asc")
     redis = Redis.new
-    cache_key = "search:#{query}"
+
+    # ✅ cache ONLY by query
+    cache_key = "search:#{query.downcase}"
 
     cached = redis.get(cache_key)
-    puts "Cache hit for query: #{query}"
-    puts "Cached result: #{cached}"
-    if cached
-      results = JSON.parse(cached)
-      if !results.empty?
-        puts "Cached result is empty for query: #{query}"
+
+    results =
+      if cached.present?
+        puts "✅ Cache hit for #{query}"
+
+        JSON.parse(cached)
+      else
+        puts "❌ Cache miss for #{query}"
+
+        sphinx_results = SphinxSearchService.search(query)
+
+        redis.set(cache_key, sphinx_results.to_json)
+        redis.expire(cache_key, 7.days.to_i)
+
+        sphinx_results
       end
-      return results
+
+    # 🔍 filter by language
+    if language.present?
+      results = results.select do |book|
+        book["language"].to_s.downcase == language.downcase
+      end
     end
 
-    puts "Cache miss for query: #{query}"
+    # ↕️ sort by title
+    results = results.sort_by do |book|
+      book["title"].to_s.downcase
+    end
 
-    results = SphinxSearchService.search(query)
-
-    redis.set(cache_key, results.to_json)
-    redis.expire(cache_key, 7.days.to_i)
+    results.reverse! if order == "desc"
 
     results
   end

@@ -13,7 +13,7 @@ class SphinxSearchService
 
     escaped_query = Mysql2::Client.escape(query)
 
-    sql = "SELECT * FROM books_all WHERE MATCH('#{escaped_query}')"
+    sql = "SELECT * FROM books_all WHERE MATCH('#{escaped_query}*')"
 
     results = client.query(sql)
 
